@@ -1,0 +1,10 @@
+name = "mechanics"
+version = "0.1.0"
+defaultTargets = ["mechanics"]
+
+[[lean_lib]]
+name = "Mechanics"
+
+[[lean_exe]]
+name = "mechanics"
+root = "Main"
